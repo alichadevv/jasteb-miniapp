@@ -1,7 +1,6 @@
 const tg = window.Telegram?.WebApp;
 tg?.ready();
 tg?.expand();
-
 const initData = tg?.initData || '';
 const headers = { 'Content-Type': 'application/json', 'x-init-data': initData };
 const $ = (id) => document.getElementById(id);
@@ -17,7 +16,7 @@ const STATUS_LABEL = {
 };
 
 async function api(path, opts = {}) {
-  const res = await fetch((window.API_BASE || '') + path, { ...opts, headers });
+  const res = await fetch((window.API_BASE || 'https://kyuuapp.kynoey.my.id') + path, { ...opts, headers });
   const body = await res.json().catch(() => ({}));
   if (!res.ok) throw new Error(body.error || res.statusText);
   return body;
