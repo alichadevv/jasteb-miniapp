@@ -1,0 +1,20 @@
+# Token bot dari @BotFather
+BOT_TOKEN=9137683178:AAHYAlbngM4W-qHkHf_oJl1WRQFhZVTp3pE
+
+# URL publik HTTPS tempat mini app ini di-host (wajib HTTPS untuk Telegram)
+WEBAPP_URL=https://kyuuapp.kynoey.my.id
+
+# Port server
+PORT=3000
+
+# Username admin (tanpa @) yang boleh akses fitur admin
+ADMIN_USERNAMES=utcrcbsou
+
+# Jeda antar pesan ke grup (ms) agar tidak kena limit Telegram
+SEND_DELAY_MS=1500
+
+# String QRIS statis dari DANA Bisnis (salin dari aplikasi DANA Bisnis, jangan di-commit)
+QRIS_STRING=00020101021126570011ID.DANA.WWW011893600915302462830802090246283080303UMI51440014ID.CO.QRIS.WWW0215ID10265251075400303UMI5204729853033605802ID5909Yuki Shop6013Kab. Banyumas6105531966304C163
+
+# Masa berlaku pesanan dalam menit sebelum otomatis kedaluwarsa
+ORDER_EXPIRY_MINUTES=15
