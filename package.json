@@ -2,10 +2,10 @@
   "name": "jasteb-miniapp",
   "version": "1.0.0",
   "description": "Jasa Tebar Promosi Produk Digital - Telegram Mini App + Bot",
-  "main": "server/index.js",
+  "main": "server.js",
   "scripts": {
-    "start": "node server/index.js",
-    "dev": "node --watch server/index.js"
+    "start": "node server.js",
+    "dev": "node --watch server.js"
   },
   "dependencies": {
     "dotenv": "^16.4.5",
