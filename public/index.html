@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Jasteb - Tebar Promosi</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Jasteb</h1>
+      <p class="sub">Tebar Promosi Produk Digital</p>
+    </div>
+    <span id="badge" class="badge hidden">Admin</span>
+  </header>
+
+  <main>
+    <section class="card">
+      <div class="card-head"><h2>Produk</h2></div>
+      <div id="products" class="list"></div>
+    </section>
+
+    <section class="card" id="sec-orders">
+      <div class="card-head"><h2>Pesanan Saya</h2></div>
+      <div id="my-orders" class="list"><p class="status">Memuat...</p></div>
+    </section>
+
+    <section class="card hidden" id="sec-admin-orders">
+      <div class="card-head"><h2>Konfirmasi Pembayaran</h2></div>
+      <div id="admin-orders" class="list"></div>
+    </section>
+
+    <section class="card hidden" id="sec-product-form">
+      <form id="form-product" class="form">
+        <h3>Tambah Produk</h3>
+        <input id="p-name" placeholder="Nama produk" required />
+        <input id="p-price" type="number" placeholder="Harga (Rp)" required />
+        <textarea id="p-desc" placeholder="Deskripsi singkat"></textarea>
+        <button type="submit" class="btn primary">Simpan Produk</button>
+      </form>
+    </section>
+
+    <section class="card hidden" id="sec-campaign">
+      <div class="card-head"><h2>Buat Kampanye</h2></div>
+      <label class="label">Pilih produk</label>
+      <select id="c-product"></select>
+      <label class="label">Pilih grup tujuan</label>
+      <div id="groups" class="list checks"></div>
+      <button id="btn-send" class="btn primary">Tebar Sekarang</button>
+      <p id="c-status" class="status"></p>
+    </section>
+  </main>
+
+  <!-- Modal checkout QRIS -->
+  <div id="modal" class="modal hidden">
+    <div class="sheet">
+      <div class="sheet-head">
+        <h2>Bayar via DANA</h2>
+        <button id="modal-close" class="close">✕</button>
+      </div>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
