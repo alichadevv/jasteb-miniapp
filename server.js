@@ -3,7 +3,7 @@ const path = require('path');
 const crypto = require('crypto');
 const express = require('express');
 const { Telegraf, Markup } = require('telegraf');
-const db = require('./db');
+const db = require('./server/db');
 
 const {
   BOT_TOKEN,
